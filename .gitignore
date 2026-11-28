@@ -14,3 +14,8 @@ dist/
 .env.*
 !.env.example
 /snapshots/
+
+# Local skill symlinks
+/skills/commit-message
+/skills/dotnet-harness-init
+/skills/python-harness-init
