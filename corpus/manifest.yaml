@@ -1,0 +1,52 @@
+- language: it
+  register_id: eu-828
+  publisher: EUR-Lex
+  title: Regolamento di esecuzione (UE) n. 828/2014 della Commissione, del 30 luglio 2014 , relativo alle prescrizioni riguardanti l'informazione dei consumatori sull'assenza di glutine o sulla sua presenza in misura ridotta negli alimenti
+  canonical_url: https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828
+  acquisition_url: https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX:32014R0828
+  legal_regime: EU
+  reviewed_territories:
+    - IT
+  audience: food business operators
+  allowed_sections:
+    - Articolo 1
+    - Articolo 2
+    - Articolo 3
+    - Articolo 4
+    - Articolo 5
+    - Allegato
+  rights_notice_url: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=it
+  attribution: "Regolamento di esecuzione - 828/2014 - IT - EUR-Lex"
+  review_cadence: 1 month
+  enabled: true
+  permissions:
+    retain: true
+    embed: true
+    display: true
+  open_review_questions: []
+- language: en
+  register_id: gb-828
+  publisher: Legislation.gov.uk
+  title: Commission Implementing Regulation (EU) No 828/2014 of 30 July 2014 on the requirements for the provision of information to consumers on the absence or reduced presence of gluten in food 
+  canonical_url: https://www.legislation.gov.uk/eur/2014/828
+  acquisition_url: https://www.legislation.gov.uk/eur/2014/828/data.html
+  legal_regime: GB
+  reviewed_territories:
+    - GB-ENG
+  audience: food business operators
+  allowed_sections:
+    - Article 1
+    - Article 2
+    - Article 3
+    - Article 4
+    - Article 5
+    - Annex
+  rights_notice_url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3
+  attribution: "Commission Implementing Regulation (EU) No 828/2014 - EN - Legislation.gov.uk"
+  review_cadence: 1 month
+  enabled: true
+  permissions:
+    retain: true
+    embed: true
+    display: true
+  open_review_questions: []
